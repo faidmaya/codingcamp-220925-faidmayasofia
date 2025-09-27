@@ -1,0 +1,15 @@
+# OS-generated files
+.DS_Store
+.DS_Store?
+
+# IDE/Editor files
+.vscode/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
